@@ -92,3 +92,13 @@ python manage.py startapp sand // make app inside root folder
 # attach this path- path('sand/', include('sand.urls')), //transfer control to app
 
 deactivate - cmd to come out of env
+
+<!-- admin panel -->
+
+python manage.py createsuperuser
+email optional
+pass
+
+<!-- model and urls -->
+
+python -m pip install Pillow -- used in images

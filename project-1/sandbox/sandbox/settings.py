@@ -121,6 +121,9 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
 ]
+# images
+MEDIA_URL = '/media/'
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')  # Specify the directory for your media files
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
