@@ -28,7 +28,7 @@ urlpatterns = [
     # path('exam/<str:subjectName>/', views.exam, name='exam'),
     # path('student/<int:id>', views.student, name='student'),
     # path('result/', views.result, name='result'),
-    # re_path(r'^hallticket/(?P<id>[0-9]{6})/$', views.hallticket, name='hallticket'),
+    
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
 
